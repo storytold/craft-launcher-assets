@@ -954,6 +954,46 @@ text = "Every tool is a CLI command and an MCP tool, and no AI is needed just to
 title = "Agent-ready"
 
 [[apps]]
+color = [112, 35, 135]
+former_bundles = []
+former_ids = []
+former_names = []
+id = "stencilcraft"
+binary = "stencilcraft"
+flatpak_id = "ai.storyteller.stencilcraft"
+mac_bundle_id = "ai.storyteller.stencilcraft"
+mac_bundle_name = "StencilCraft"
+website = "https://github.com/storytold/stencilcraft"
+windows_msi_publisher = "Learning Machines LLC"
+deb_package = "stencilcraft"
+rpm_package = "stencilcraft"
+desktop_categories = ["Graphics", "2DGraphics", "VectorGraphics"]
+startup_wm_class = "ai.storyteller.stencilcraft"
+icon_url = "https://getartcraft.com/launcher-app-icons/stencilcraft-fd5c87367d12c6146d5620afcdd195f8c05dfedffbb4648457966dfb4566ab20.png"
+icon_sha256 = "fd5c87367d12c6146d5620afcdd195f8c05dfedffbb4648457966dfb4566ab20"
+ink_dark = [207, 152, 224]
+ink_light = [92, 24, 112]
+kind = "official"
+mac_team = "DJ6XS33FX8"
+name = "StencilCraft"
+publisher = "ArtCraft"
+repo = "storytold/stencilcraft"
+tagline = "Vinyl, stencil and laser cut studio"
+[apps.details]
+headline = "Prepare vector paths, kerf offsets, tiling, and machine jobs for vinyl cutters and lasers."
+about = "Design and prepare cut jobs for vinyl cutters, stencils, and lasers in a fast, native app. Open source, offline, and yours."
+platforms = "macOS, Windows, Linux, FreeBSD"
+[[apps.details.features]]
+text = "SVG, DXF, and native vector editing with bridged stencils and kerf compensation."
+title = "Cut-ready paths"
+[[apps.details.features]]
+text = "Nesting, mat layout, and multi-tile splitting for large vinyl and laser jobs."
+title = "Tiling and layout"
+[[apps.details.features]]
+text = "Direct job preparation for hobby and studio cutters and laser engravers."
+title = "Machine output"
+
+[[apps]]
 bundle = "io.tangencylabs.solidcraft"
 color = [70, 161, 251]
 former_bundles = ["ai.storyteller.solidcraft", "ai.storyteller.solvecraft"]
