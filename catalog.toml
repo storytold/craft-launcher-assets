@@ -1124,7 +1124,7 @@ title = "Desktop, web and agents"
 [[apps]]
 bundle = "com.alientechsoftware.notecraft"
 color = [122, 69, 184]
-former_bundles = ["notecraft"]
+former_bundles = []
 former_ids = []
 former_names = []
 id = "notecraft"
@@ -1147,9 +1147,10 @@ msi_publisher = "AlienTech Software"
 name = "NoteCraft"
 publisher = "AlienTech Software"
 repo = "AlienTechSoftware/notecraft"
+site = "https://github.com/AlienTechSoftware/notecraft"
 tagline = "Local-first notes with canvas pages and OneNote import"
 [apps.details]
-headline = "Your notes as plain files, with canvas pages and OneNote import."
+headline = "Your notes as plain files, with canvas pages and .one notebook import."
 about = "A local-first note-taking app written in pure Rust: notebooks, sections and pages are plain folders on your disk. Sync them with any tool you already use, with no server, no account and no database. Write on a page in its finished look, with free-form canvas layouts, import your OneNote notebooks, and keep everything yours."
 platforms = "Windows, Linux, macOS, Android, web"
 [[apps.details.features]]
@@ -1160,7 +1161,7 @@ text = "HTML for rich layouts and canvas pages, or CommonMark for simple Markdow
 title = "Two page formats"
 [[apps.details.features]]
 text = "Read and import .one section files: import from your old notebook into NoteCraft's open format."
-title = "OneNote import"
+title = "Import .one notebooks"
 [[apps.details.features]]
 text = "Positioned text boxes, images and tables on a canvas, with move and resize by mouse."
 title = "Free-form pages"
