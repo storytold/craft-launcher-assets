@@ -1120,3 +1120,53 @@ title = "Files"
 [[apps.details.features]]
 text = "A desktop app, a browser app, a CLI and an MCP server, all running the same commands."
 title = "Desktop, web and agents"
+
+[[apps]]
+bundle = "com.alientechsoftware.notecraft"
+color = [122, 69, 184]
+former_bundles = ["notecraft"]
+former_ids = []
+former_names = []
+id = "notecraft"
+binary = "notecraft"
+flatpak_id = "com.alientechsoftware.notecraft"
+mac_bundle_id = "com.alientechsoftware.notecraft"
+mac_bundle_name = "NoteCraft"
+website = "https://github.com/AlienTechSoftware/notecraft"
+windows_msi_publisher = "AlienTech Software"
+deb_package = "notecraft"
+rpm_package = "notecraft"
+desktop_categories = ["Office", "Utility"]
+startup_wm_class = "com.alientechsoftware.notecraft"
+icon_url = "https://getartcraft.com/launcher-app-icons/notecraft-d0f570ddb8d9509760631a429bd14b2fa9ebc71bbfeb8321d6d11747cf4676c9.png"
+icon_sha256 = "d0f570ddb8d9509760631a429bd14b2fa9ebc71bbfeb8321d6d11747cf4676c9"
+ink_dark = [200, 179, 232]
+ink_light = [90, 35, 136]
+kind = "community"
+msi_publisher = "AlienTech Software"
+name = "NoteCraft"
+publisher = "AlienTech Software"
+repo = "AlienTechSoftware/notecraft"
+tagline = "Local-first notes with canvas pages and OneNote import"
+[apps.details]
+headline = "Your notes as plain files, with canvas pages and OneNote import."
+about = "A local-first note-taking app written in pure Rust: notebooks, sections and pages are plain folders on your disk. Sync them with any tool you already use, with no server, no account and no database. Write on a page in its finished look, with free-form canvas layouts, import your OneNote notebooks, and keep everything yours."
+platforms = "Windows, Linux, macOS, Android, web"
+[[apps.details.features]]
+text = "Notebooks and pages are plain folders and files on your disk, synced by any tool you choose."
+title = "Your files, your folders"
+[[apps.details.features]]
+text = "HTML for rich layouts and canvas pages, or CommonMark for simple Markdown text, per page or per notebook."
+title = "Two page formats"
+[[apps.details.features]]
+text = "Read and import .one section files: import from your old notebook into NoteCraft's open format."
+title = "OneNote import"
+[[apps.details.features]]
+text = "Positioned text boxes, images and tables on a canvas, with move and resize by mouse."
+title = "Free-form pages"
+[[apps.details.features]]
+text = "Headings, bold, italic, links, lists, tables, equations, diagrams and tags: see them as you write."
+title = "Write in its look"
+[[apps.details.features]]
+text = "A command line and an MCP server let you and your AI read and write notes without the window."
+title = "Drivable by agents"
