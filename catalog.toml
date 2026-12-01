@@ -1148,10 +1148,10 @@ name = "NoteCraft"
 publisher = "AlienTech"
 repo = "AlienTechSoftware/notecraft"
 site = "https://github.com/AlienTechSoftware/notecraft"
-tagline = "Local-first notes with canvas pages and OneNote import"
+tagline = "Notes, notebooks and canvas pages"
 [apps.details]
-headline = "Your notes as plain files, with canvas pages and .one notebook import."
-about = "A local-first note-taking app written in pure Rust: notebooks, sections and pages are plain folders on your disk. Sync them with any tool you already use, with no server, no account and no database. Write on a page in its finished look, with free-form canvas layouts, import your OneNote notebooks, and keep everything yours."
+headline = "Local-first notes and canvas pages as plain files."
+about = "A local-first note-taking app written in pure Rust: notebooks, sections and pages are plain folders on your disk. Sync them with any tool you already use, with no server, no account and no database. Write on a page in its finished look, with free-form canvas layouts, import your .one notebooks, and keep everything yours."
 platforms = "Windows, Linux, macOS, Android, web"
 [[apps.details.features]]
 text = "Notebooks and pages are plain folders and files on your disk, synced by any tool you choose."
