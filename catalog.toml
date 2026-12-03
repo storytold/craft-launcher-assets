@@ -1030,6 +1030,48 @@ text = "Direct job preparation for hobby and studio cutters and laser engravers.
 title = "Machine output"
 
 [[apps]]
+color = [138, 77, 234]
+former_bundles = []
+former_ids = []
+former_names = []
+id = "loopcraft"
+binary = "loopcraft"
+flatpak_id = "ai.storyteller.loopcraft"
+mac_bundle_id = "ai.storyteller.loopcraft"
+mac_bundle_name = "LoopCraft"
+website = "https://github.com/storytold/loopcraft"
+windows_msi_publisher = "Learning Machines LLC"
+deb_package = "loopcraft"
+rpm_package = "loopcraft"
+desktop_categories = ["AudioVideo", "Audio", "Music", "Sequencer", "Midi"]
+startup_wm_class = "ai.storyteller.loopcraft"
+icon_url = "https://getartcraft.com/launcher-app-icons/loopcraft-76e9603dc07b83c35d99e4a0e54d31ee6a0dd0272756421ef60b3e8c4b1c83ac.png"
+icon_sha256 = "76e9603dc07b83c35d99e4a0e54d31ee6a0dd0272756421ef60b3e8c4b1c83ac"
+nightly_icon_url = "https://getartcraft.com/launcher-nightly-icons/loopcraft-3502d5cf686d54cbb94a75d372208f2c2ff7150f981a861c38a880a6a803ad8e.png"
+nightly_icon_sha256 = "3502d5cf686d54cbb94a75d372208f2c2ff7150f981a861c38a880a6a803ad8e"
+ink_dark = [196, 165, 250]
+ink_light = [91, 33, 182]
+kind = "official"
+mac_team = "DJ6XS33FX8"
+name = "LoopCraft"
+publisher = "ArtCraft"
+repo = "storytold/loopcraft"
+tagline = "Pattern-based music workstation"
+[apps.details]
+headline = "Sequence beats, piano roll melodies, synths, and effects in a fast native workstation."
+about = "Build beats, patterns, and full songs with built-in synths, samplers, effects, mixer routing, and CLAP/VST3 plugin hosting. Open source, offline, and yours."
+platforms = "macOS, Windows, Linux, FreeBSD"
+[[apps.details.features]]
+text = "Step sequencer, piano roll, and playlist arrangement built around fast pattern workflows."
+title = "Patterns and beats"
+[[apps.details.features]]
+text = "Built-in synthesizers, drum pads, sampler, and effects plus native CLAP and VST3 hosting."
+title = "Instruments and plugins"
+[[apps.details.features]]
+text = "Multi-track mixer with automation, audio recording, MIDI input, and WAV/FLAC/MP3 export."
+title = "Mix and export"
+
+[[apps]]
 bundle = "io.tangencylabs.solidcraft"
 color = [70, 161, 251]
 former_bundles = ["ai.storyteller.solidcraft", "ai.storyteller.solvecraft"]
