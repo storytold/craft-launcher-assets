@@ -1213,3 +1213,48 @@ title = "Write in its look"
 [[apps.details.features]]
 text = "A command line and an MCP server let you and your AI read and write notes without the window."
 title = "Drivable by agents"
+
+[[apps]]
+bundle = "io.github.baradhili.tarahi"
+color = [104, 99, 231]
+former_bundles = ["com.diagramcraft.app"]
+former_ids = []
+former_names = []
+id = "tarahi"
+binary = "tarahi"
+flatpak_id = "io.github.baradhili.tarahi"
+mac_bundle_id = "io.github.baradhili.tarahi"
+mac_bundle_name = "Tarahi"
+website = "https://github.com/baradhili/Tarahi"
+windows_msi_publisher = "Tarahi contributors"
+deb_package = "tarahi"
+rpm_package = "tarahi"
+desktop_categories = ["Graphics", "VectorGraphics", "Office"]
+startup_wm_class = "Tarahi"
+icon_url = "https://getartcraft.com/launcher-app-icons/tarahi-6313bebfd1bf59322f9e813f8711d3d4a6c139567525574954921d39fb210f3d.png"
+icon_sha256 = "6313bebfd1bf59322f9e813f8711d3d4a6c139567525574954921d39fb210f3d"
+ink_dark = [160, 156, 255]
+ink_light = [80, 72, 214]
+kind = "community"
+msi_publisher = "Tarahi contributors"
+name = "Tarahi"
+publisher = "Tarahi"
+repo = "baradhili/Tarahi"
+site = "https://github.com/baradhili/Tarahi"
+tagline = "Diagrams for .vsdx files"
+[apps.details]
+headline = "Diagrams that open and save the .vsdx files you already have."
+about = "An open-source diagram editor written in Rust. It reads and writes .vsdx drawings, .vstx templates and .vssx stencils without dropping what it does not show yet, renders them as people expect, and edits them through undoable commands. Built clean-room from file-format and behaviour observations. Early, and already usable."
+platforms = "macOS, Windows, Linux"
+[[apps.details.features]]
+text = "Drawings, templates and stencils opened and saved losslessly, and exported to SVG, PNG and PDF."
+title = "Files"
+[[apps.details.features]]
+text = "Masters, groups, layers, themes, gradients, fill patterns, text fields and per-shape formulas."
+title = "Shapes"
+[[apps.details.features]]
+text = "Connectors that route around shapes and hop where lines cross."
+title = "Connectors"
+[[apps.details.features]]
+text = "A ribbon, stencil panes and a cell sheet for every shape, page and document."
+title = "Desktop app"
