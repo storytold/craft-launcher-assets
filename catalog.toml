@@ -1213,3 +1213,33 @@ title = "Write in its look"
 [[apps.details.features]]
 text = "A command line and an MCP server let you and your AI read and write notes without the window."
 title = "Drivable by agents"
+
+[[apps]]
+bundle = "com.commonwealthrobotics.cadoodle"
+color = [42, 62, 140]
+former_bundles = []
+former_ids = []
+former_names = []
+id = "cadoodle"
+binary = "cadoodle"
+mac_bundle_id = "com.commonwealthrobotics.cadoodle"
+mac_bundle_name = "CaDoodle"
+website = "https://cadoodlecad.com/"
+deb_package = "cadoodle"
+desktop_categories = ["Education", "Graphics", "3DGraphics"]
+startup_wm_class = "CaDoodle"
+icon_url = "https://getartcraft.com/launcher-app-icons/cadoodle-55f61cca664d988e795293f2a173d0db9dddc9debb29db13f9abb2237ae97127.png"
+icon_sha256 = "55f61cca664d988e795293f2a173d0db9dddc9debb29db13f9abb2237ae97127"
+ink_dark = [158, 181, 255]
+ink_light = [35, 50, 115]
+kind = "community"
+mac_team = "HWP9CM2X42"
+name = "CaDoodle"
+publisher = "Common Wealth Robotics"
+repo = "CommonWealthRobotics/CaDoodle"
+site = "https://cadoodlecad.com/"
+tagline = "3D design with drag-and-drop shapes"
+[apps.details]
+headline = "Build 3D models by arranging shapes."
+about = "CaDoodle is a free, open-source CAD application from Common Wealth Robotics. Create 3D designs with a drag-and-drop workspace on Windows, macOS, and Linux."
+platforms = "Windows, macOS, Linux"
