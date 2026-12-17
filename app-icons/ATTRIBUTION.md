@@ -31,6 +31,6 @@ Launcher icons; filenames contain the app ID and SHA-256 hash. Any modifications
 - Path: `app-icons/cadoodle-55f61cca664d988e795293f2a173d0db9dddc9debb29db13f9abb2237ae97127.png`
 - Title: CaDoodle app icon, 128 px
 - Author: Common Wealth Robotics and the CaDoodle contributors
-- Source: [`CommonWealthRobotics/CaDoodle`, release `1.9.16`, commit `062d7d6e2fc69b4ebfee0396ada1dc104bf17c19`](https://github.com/CommonWealthRobotics/CaDoodle/blob/062d7d6e2fc69b4ebfee0396ada1dc104bf17c19/SourceIcon.png)
-- License: CC0-1.0; upstream [`LICENSE`](https://github.com/CommonWealthRobotics/CaDoodle/blob/062d7d6e2fc69b4ebfee0396ada1dc104bf17c19/LICENSE), included as [`LICENSE-CC0-CaDoodle.txt`](LICENSE-CC0-CaDoodle.txt)
+- Source: [`CommonWealthRobotics/CaDoodle`, release `1.9.17`, commit `9f5cb90d09faa314469dda1a3e76b26c17ae4e28`](https://github.com/CommonWealthRobotics/CaDoodle/blob/9f5cb90d09faa314469dda1a3e76b26c17ae4e28/SourceIcon.png)
+- License: CC0-1.0; upstream [`LICENSE`](https://github.com/CommonWealthRobotics/CaDoodle/blob/9f5cb90d09faa314469dda1a3e76b26c17ae4e28/LICENSE), included as [`LICENSE-CC0-CaDoodle.txt`](LICENSE-CC0-CaDoodle.txt)
 - Processing: resized `SourceIcon.png` from 1080 × 1080 to 128 × 128 with Pillow's Lanczos filter; PNG metadata removed and transparency preserved
