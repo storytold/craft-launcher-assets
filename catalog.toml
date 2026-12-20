@@ -1238,7 +1238,7 @@ name = "DriveCraft"
 publisher = "Fabrizio Balliano"
 repo = "fballiano/drivecraft"
 site = "https://drivecraft.fabrizioballiano.com/"
-tagline = "Sync your cloud files with a folder"
+tagline = "Sync your cloud drives with your computer"
 [apps.details]
 headline = "Real copies of your cloud files in a folder, synced in both directions."
 about = "An open source replacement for the apps of OneDrive, Dropbox, Box and more. DriveCraft keeps your cloud files in a folder on your computer and syncs them in both directions. You select the folders that sync; the other folders stay only online. It uses rclone for the sync and includes it, so you install nothing else. No telemetry, and no server of its own between your computer and your cloud."
