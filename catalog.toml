@@ -1185,6 +1185,7 @@ icon_sha256 = "d0f570ddb8d9509760631a429bd14b2fa9ebc71bbfeb8321d6d11747cf4676c9"
 ink_dark = [200, 179, 232]
 ink_light = [90, 35, 136]
 kind = "community"
+mac_team = "A78T59XWYL"
 msi_publisher = "AlienTech Software"
 name = "NoteCraft"
 publisher = "AlienTech"
