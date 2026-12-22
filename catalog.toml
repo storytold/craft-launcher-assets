@@ -1072,6 +1072,48 @@ text = "Multi-track mixer with automation, audio recording, MIDI input, and WAV/
 title = "Mix and export"
 
 [[apps]]
+color = [0, 105, 245]
+former_bundles = []
+former_ids = []
+former_names = []
+id = "boxcraft"
+binary = "boxcraft"
+flatpak_id = "ai.storyteller.boxcraft"
+mac_bundle_id = "ai.storyteller.boxcraft"
+mac_bundle_name = "BoxCraft"
+website = "https://github.com/storytold/boxcraft"
+windows_msi_publisher = "Learning Machines LLC"
+deb_package = "boxcraft"
+rpm_package = "boxcraft"
+desktop_categories = ["System", "Emulator"]
+startup_wm_class = "ai.storyteller.boxcraft"
+icon_url = "https://getartcraft.com/launcher-app-icons/boxcraft-53968d2fc02b0d2354b0864546f401415635f260007021e88582b1b772988559.png"
+icon_sha256 = "53968d2fc02b0d2354b0864546f401415635f260007021e88582b1b772988559"
+nightly_icon_url = "https://getartcraft.com/launcher-nightly-icons/boxcraft-c138afc3a2a757c077e6fc0e453dd9d3df01128193d7b16ca02ea3ac2df306af.png"
+nightly_icon_sha256 = "c138afc3a2a757c077e6fc0e453dd9d3df01128193d7b16ca02ea3ac2df306af"
+ink_dark = [122, 178, 255]
+ink_light = [0, 74, 184]
+kind = "official"
+mac_team = "DJ6XS33FX8"
+name = "BoxCraft"
+publisher = "ArtCraft"
+repo = "storytold/boxcraft"
+tagline = "Virtual machine manager"
+[apps.details]
+headline = "Create, install, run, and snapshot virtual machines on the hypervisor your computer already has."
+about = "Build and run virtual machine labs from a native desktop app, a scriptable CLI, and a local MCP server, all on one engine. No account and no cloud service. Open source and yours."
+platforms = "macOS, Windows, Linux, FreeBSD"
+[[apps.details.features]]
+text = "Verified installer downloads, guided unattended setup for Ubuntu, Debian, Fedora, FreeBSD, and more, or boot any ISO."
+title = "From ISO to desktop"
+[[apps.details.features]]
+text = "Import single-disk VirtualBox and VMware machines, OVA appliances, and VDI, VHD, or VMDK disks, and export them back."
+title = "Bring your machines"
+[[apps.details.features]]
+text = "Snapshots, clones, NAT and host-only networking, plus JSON CLI and MCP automation for agents and scripts."
+title = "Snapshots and automation"
+
+[[apps]]
 bundle = "io.tangencylabs.solidcraft"
 color = [70, 161, 251]
 former_bundles = ["ai.storyteller.solidcraft", "ai.storyteller.solvecraft"]
