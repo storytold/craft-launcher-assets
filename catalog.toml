@@ -1244,7 +1244,7 @@ headline = "Real copies of your cloud files in a folder, synced in both directio
 about = "An open source replacement for the apps of OneDrive, Dropbox, Box and more. DriveCraft keeps your cloud files in a folder on your computer and syncs them in both directions. You select the folders that sync; the other folders stay only online. It uses rclone for the sync and includes it, so you install nothing else. No telemetry, and no server of its own between your computer and your cloud."
 platforms = "macOS, Windows, Linux"
 [[apps.details.features]]
-text = "OneDrive, Google Drive, Dropbox, Box, pCloud, kDrive, HiDrive, Yandex Disk, iCloud Drive, MEGA, Nextcloud, SFTP servers, S3 storage and pixeldrain, with more than one account at a time."
+text = "OneDrive, Google Drive, Dropbox, Box, pCloud, kDrive, HiDrive, Yandex Disk, iCloud Drive, MEGA, Nextcloud, SFTP servers, S3 storage, pixeldrain and Koofr, with more than one account at a time."
 title = "Many clouds, many accounts"
 [[apps.details.features]]
 text = "Each folder is On (it syncs to this computer), Off (it stays only online) or On demand."
