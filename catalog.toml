@@ -1256,3 +1256,49 @@ title = "Write in its look"
 [[apps.details.features]]
 text = "A command line and an MCP server let you and your AI read and write notes without the window."
 title = "Drivable by agents"
+
+[[apps]]
+bundle = "io.github.nilres.OpenECraft"
+color = [44, 114, 204]
+former_bundles = []
+former_ids = []
+former_names = []
+id = "openecraft"
+binary = "openecraft"
+flatpak_id = "io.github.nilres.OpenECraft"
+mac_bundle_id = "io.github.nilres.OpenECraft"
+mac_bundle_name = "OpenECraft"
+website = "https://openecraft.org"
+deb_package = "openecraft"
+rpm_package = "openecraft"
+desktop_categories = ["Graphics", "Science", "Engineering", "Electronics"]
+startup_wm_class = "OpenECraft"
+icon_url = "https://getartcraft.com/launcher-app-icons/openecraft-e3118f111e521561f567438dba54fd403d3447aaff19ea7aaa2215e90b34f99b.png"
+icon_sha256 = "e3118f111e521561f567438dba54fd403d3447aaff19ea7aaa2215e90b34f99b"
+ink_dark = [140, 188, 250]
+ink_light = [21, 69, 134]
+kind = "community"
+name = "OpenECraft"
+publisher = "OpenECraft"
+repo = "nilres/OpenECraft"
+site = "https://openecraft.org"
+tagline = "Electrical schematics and panel layout"
+[apps.details]
+headline = "Electrical schematics, reports and the panel in 3D."
+about = "An open-source electrical CAE editor written in Rust. Draw schematics in which coils, contacts, terminals and cables belong to devices, with cross references and reports that stay current, then lay out the panel in 3D and route its wires. A young project at 0.1.x, and it can be driven by AI agents through its MCP server."
+platforms = "Windows, Linux, macOS, web"
+[[apps.details.features]]
+text = "Devices with live cross references, terminals, cables and PLC cards, drawn with about 330 IEC 60617 symbols and further symbol sets."
+title = "Schematics"
+[[apps.details.features]]
+text = "Rails, ducts and devices at real size, with wires routed through the ducts and the fill level of each duct."
+title = "Panel layout in 3D"
+[[apps.details.features]]
+text = "Terminal, cable and wiring reports, bills of materials, and a project check that lists what is missing or contradicts itself."
+title = "Reports and checks"
+[[apps.details.features]]
+text = "PDF, DXF, DWG and SVG drawings; the panel as STEP, IGES, IFC, JT and glTF; exchange with KiCad and FreeCAD."
+title = "Files"
+[[apps.details.features]]
+text = "A desktop app, a browser app, a command line and an MCP server, all working on the same projects."
+title = "Desktop, web and agents"
