@@ -1256,3 +1256,50 @@ title = "Write in its look"
 [[apps.details.features]]
 text = "A command line and an MCP server let you and your AI read and write notes without the window."
 title = "Drivable by agents"
+
+[[apps]]
+bundle = "io.github.fballiano.drivecraft"
+color = [94, 79, 216]
+former_bundles = []
+former_ids = []
+former_names = []
+id = "drivecraft"
+binary = "drivecraft"
+flatpak_id = "io.github.fballiano.drivecraft"
+mac_bundle_id = "io.github.fballiano.drivecraft"
+mac_bundle_name = "DriveCraft"
+website = "https://drivecraft.fabrizioballiano.com/"
+deb_package = "drivecraft"
+rpm_package = "drivecraft"
+desktop_categories = ["Network", "FileTransfer"]
+startup_wm_class = "io.github.fballiano.drivecraft"
+icon_url = "https://getartcraft.com/launcher-app-icons/drivecraft-d1a1c879440e7081e313bf6162c6161420b55ccff020ad98fdefbe6348f91491.png"
+icon_sha256 = "d1a1c879440e7081e313bf6162c6161420b55ccff020ad98fdefbe6348f91491"
+ink_dark = [157, 144, 250]
+ink_light = [94, 79, 216]
+kind = "community"
+mac_team = "H95XQBELRP"
+name = "DriveCraft"
+publisher = "Fabrizio Balliano"
+repo = "fballiano/drivecraft"
+site = "https://drivecraft.fabrizioballiano.com/"
+tagline = "Sync your cloud drives with your computer"
+[apps.details]
+headline = "Real copies of your cloud files in a folder, synced in both directions."
+about = "An open source replacement for the apps of OneDrive, Dropbox, Box and more. DriveCraft keeps your cloud files in a folder on your computer and syncs them in both directions. You select the folders that sync; the other folders stay only online. It uses rclone for the sync and includes it, so you install nothing else. No telemetry, and no server of its own between your computer and your cloud."
+platforms = "macOS, Windows, Linux"
+[[apps.details.features]]
+text = "OneDrive, Google Drive, Dropbox, Box, pCloud, kDrive, HiDrive, Yandex Disk, iCloud Drive, MEGA, Nextcloud, SFTP servers, S3 storage, pixeldrain and Koofr, with more than one account at a time."
+title = "Many clouds, many accounts"
+[[apps.details.features]]
+text = "Each folder is On (it syncs to this computer), Off (it stays only online) or On demand."
+title = "Selective sync"
+[[apps.details.features]]
+text = "A placeholder for each file: the file downloads when you open it, and Keep only online frees the space again."
+title = "Files on demand"
+[[apps.details.features]]
+text = "A missing folder stops the sync, so it cannot delete your files online. A file that changed on both sides keeps both versions until you choose one."
+title = "Safe by design"
+[[apps.details.features]]
+text = "DriveCraft runs in the menu bar or the system tray, and shows each file while it transfers."
+title = "In the tray"
