@@ -1256,3 +1256,48 @@ title = "Write in its look"
 [[apps.details.features]]
 text = "A command line and an MCP server let you and your AI read and write notes without the window."
 title = "Drivable by agents"
+
+[[apps]]
+bundle = "com.carbocode.assetcraft"
+color = [56, 132, 204]
+former_bundles = []
+former_ids = []
+former_names = []
+id = "assetcraft"
+binary = "assetcraft-desktop"
+flatpak_id = "com.carbocode.assetcraft"
+mac_bundle_id = "com.carbocode.assetcraft"
+mac_bundle_name = "AssetCraft"
+website = "https://carbocode.github.io/AssetCraft/"
+windows_msi_publisher = "Carbocode"
+deb_package = "assetcraft"
+rpm_package = "assetcraft"
+desktop_categories = ["Graphics", "Utility"]
+startup_wm_class = "com.carbocode.assetcraft"
+icon_url = "https://getartcraft.com/launcher-app-icons/assetcraft-72b23345cbf6ae3fbf13cd379b9c656a8cb806ca06e845c2f61c94b68496e405.png"
+icon_sha256 = "72b23345cbf6ae3fbf13cd379b9c656a8cb806ca06e845c2f61c94b68496e405"
+ink_dark = [164, 208, 248]
+ink_light = [24, 78, 136]
+kind = "community"
+msi_publisher = "Carbocode"
+name = "AssetCraft"
+publisher = "Carbocode"
+repo = "Carbocode/AssetCraft"
+site = "https://carbocode.github.io/AssetCraft/"
+tagline = "Creative asset library and native previewer"
+[apps.details]
+headline = "Organize, search and preview creative assets locally in pure Rust."
+about = "A local-first creative asset manager and file browser by Carbocode, written in pure Rust. Organize images, 3D models, hardware-accelerated video, audio, fonts, vectors, CAD drawings, palettes and PDFs in Linked or Managed libraries — with local OCR, SigLIP2 semantic search, C2PA provenance inspection, third-party extensions, a CLI and a 38-tool MCP server."
+platforms = "Windows, Linux, macOS"
+[[apps.details.features]]
+text = "Browse folders on disk or organize Linked and Managed libraries with nested categories, hierarchical tags, Smart Folders, ratings, and point/timed comments."
+title = "Libraries and file browser"
+[[apps.details.features]]
+text = "Native GPU-accelerated previews for images, RAW, PSD, HDR/EXR, 4K60 video, audio waveforms, 3D PBR meshes, CAD 2D, fonts, Lottie, palettes and multi-page PDFs."
+title = "Dedicated native viewers"
+[[apps.details.features]]
+text = "Optional local OCR and SigLIP2 semantic search (text, visual similarity, image search, tag suggestions) running offline with zero telemetry."
+title = "Offline OCR and semantic AI"
+[[apps.details.features]]
+text = "Desktop app, headless CLI, third-party Extension API v1.0, and a 38-tool read-only-by-default MCP server for AI agents."
+title = "Desktop, CLI, extensions and MCP"
