@@ -1282,16 +1282,16 @@ site = "https://mustafayusufyalcin.github.io/groovecraft/"
 tagline = "Pattern-based beat making"
 [apps.details]
 headline = "Build beats from patterns, then arrange and mix."
-about = "An open-source beat maker by Mustafa Yusuf Yalçın and Yusuf Arslan, written in Rust. Every sound is synthesized by the app itself, so there is nothing else to download. GrooveCraft is an early alpha: version 0.2.0 has no samples, MIDI input, audio recording or undo."
+about = "An open-source beat maker by Mustafa Yusuf Yalçın and Yusuf Arslan, written in Rust. Its instruments are synthesized by the app itself, so there is nothing else to download, and a sampler plays your own WAV files. GrooveCraft is an early alpha: there is no audio recording, MIDI input or plug-in support yet."
 platforms = "macOS, Windows, Linux, web"
 [[apps.details.features]]
-text = "A step grid with 16, 32 or 64 steps per pattern, a piano roll for melodies, and swing."
+text = "A step grid with 16, 32 or 64 steps per pattern, a piano roll for melodies, swing, and undo for every edit."
 title = "Patterns"
 [[apps.details.features]]
-text = "A timeline that lines patterns up into a song, and a mixer with level, pan, mute and solo per track and built-in filter, delay and reverb effects."
+text = "A timeline that lines patterns up into a song, automation clips, and a mixer with EQ, compressor, delay, reverb and more on every track."
 title = "Arrangement"
 [[apps.details.features]]
-text = "Eleven built-in synthesized instruments, from kick and hats to sub bass, lead and pad, and export to a WAV file."
+text = "Thirteen synthesized instruments, from kick and hats to 808 bass, lead and pad, a sampler, WAV export, and MIDI files in and out."
 title = "Sound"
 [[apps.details.features]]
 text = "A desktop app, a browser build, a CLI and an MCP server: an AI agent can build and export a beat from start to finish."
