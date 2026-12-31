@@ -1256,3 +1256,43 @@ title = "Write in its look"
 [[apps.details.features]]
 text = "A command line and an MCP server let you and your AI read and write notes without the window."
 title = "Drivable by agents"
+
+[[apps]]
+bundle = "io.github.mustafayusufyalcin.groovecraft"
+color = [242, 155, 62]
+former_bundles = ["io.github.mustafayusufyalcin.beatcraft"]
+former_ids = ["beatcraft"]
+former_names = ["BeatCraft"]
+id = "groovecraft"
+binary = "groovecraft"
+mac_bundle_id = "io.github.mustafayusufyalcin.groovecraft"
+mac_bundle_name = "GrooveCraft"
+website = "https://mustafayusufyalcin.github.io/groovecraft/"
+desktop_categories = ["AudioVideo", "Audio", "Music", "Sequencer"]
+startup_wm_class = "io.github.mustafayusufyalcin.groovecraft"
+icon_url = "https://getartcraft.com/launcher-app-icons/groovecraft-798503eba615657dcbdd174b0fb31d66b7d0ea5a4f0bd24332d2950715a3bcb0.png"
+icon_sha256 = "798503eba615657dcbdd174b0fb31d66b7d0ea5a4f0bd24332d2950715a3bcb0"
+ink_dark = [247, 178, 102]
+ink_light = [158, 84, 6]
+kind = "community"
+name = "GrooveCraft"
+publisher = "GrooveCraft"
+repo = "MustafaYusufYalcin/groovecraft"
+site = "https://mustafayusufyalcin.github.io/groovecraft/"
+tagline = "Pattern-based beat making"
+[apps.details]
+headline = "Build beats from patterns, then arrange and mix."
+about = "An open-source beat maker by Mustafa Yusuf Yalçın and Yusuf Arslan, written in Rust. Its instruments are synthesized by the app itself, so there is nothing else to download, and a sampler plays your own WAV files. GrooveCraft is an early alpha: there is no audio recording, MIDI input or plug-in support yet."
+platforms = "macOS, Windows, Linux, web"
+[[apps.details.features]]
+text = "A step grid with 16, 32 or 64 steps per pattern, a piano roll for melodies, swing, and undo for every edit."
+title = "Patterns"
+[[apps.details.features]]
+text = "A timeline that lines patterns up into a song, automation clips, and a mixer with EQ, compressor, delay, reverb and more on every track."
+title = "Arrangement"
+[[apps.details.features]]
+text = "Thirteen synthesized instruments, from kick and hats to 808 bass, lead and pad, a sampler, WAV export, and MIDI files in and out."
+title = "Sound"
+[[apps.details.features]]
+text = "A desktop app, a browser build, a CLI and an MCP server: an AI agent can build and export a beat from start to finish."
+title = "Desktop, web and agents"
