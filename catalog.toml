@@ -1258,31 +1258,31 @@ text = "A command line and an MCP server let you and your AI read and write note
 title = "Drivable by agents"
 
 [[apps]]
-bundle = "io.github.mustafayusufyalcin.beatcraft"
+bundle = "io.github.mustafayusufyalcin.groovecraft"
 color = [242, 155, 62]
-former_bundles = []
-former_ids = []
-former_names = []
-id = "beatcraft"
-binary = "beatcraft"
-mac_bundle_id = "io.github.mustafayusufyalcin.beatcraft"
-mac_bundle_name = "BeatCraft"
-website = "https://mustafayusufyalcin.github.io/beatcraft/"
+former_bundles = ["io.github.mustafayusufyalcin.beatcraft"]
+former_ids = ["beatcraft"]
+former_names = ["BeatCraft"]
+id = "groovecraft"
+binary = "groovecraft"
+mac_bundle_id = "io.github.mustafayusufyalcin.groovecraft"
+mac_bundle_name = "GrooveCraft"
+website = "https://mustafayusufyalcin.github.io/groovecraft/"
 desktop_categories = ["AudioVideo", "Audio", "Music", "Sequencer"]
-startup_wm_class = "io.github.mustafayusufyalcin.beatcraft"
-icon_url = "https://getartcraft.com/launcher-app-icons/beatcraft-798503eba615657dcbdd174b0fb31d66b7d0ea5a4f0bd24332d2950715a3bcb0.png"
+startup_wm_class = "io.github.mustafayusufyalcin.groovecraft"
+icon_url = "https://getartcraft.com/launcher-app-icons/groovecraft-798503eba615657dcbdd174b0fb31d66b7d0ea5a4f0bd24332d2950715a3bcb0.png"
 icon_sha256 = "798503eba615657dcbdd174b0fb31d66b7d0ea5a4f0bd24332d2950715a3bcb0"
 ink_dark = [247, 178, 102]
 ink_light = [158, 84, 6]
 kind = "community"
-name = "BeatCraft"
-publisher = "BeatCraft"
-repo = "MustafaYusufYalcin/beatcraft"
-site = "https://mustafayusufyalcin.github.io/beatcraft/"
+name = "GrooveCraft"
+publisher = "GrooveCraft"
+repo = "MustafaYusufYalcin/groovecraft"
+site = "https://mustafayusufyalcin.github.io/groovecraft/"
 tagline = "Pattern-based beat making"
 [apps.details]
 headline = "Build beats from patterns, then arrange and mix."
-about = "An open-source beat maker by Mustafa Yusuf Yalçın and Yusuf Arslan, written in Rust. Every sound is synthesized by the app itself, so there is nothing else to download. BeatCraft is an early alpha: version 0.2.0 has no samples, MIDI input, audio recording or undo."
+about = "An open-source beat maker by Mustafa Yusuf Yalçın and Yusuf Arslan, written in Rust. Every sound is synthesized by the app itself, so there is nothing else to download. GrooveCraft is an early alpha: version 0.2.0 has no samples, MIDI input, audio recording or undo."
 platforms = "macOS, Windows, Linux, web"
 [[apps.details.features]]
 text = "A step grid with 16, 32 or 64 steps per pattern, a piano roll for melodies, and swing."
